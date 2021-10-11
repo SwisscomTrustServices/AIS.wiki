@@ -16,16 +16,29 @@ _**PAdES**_ (PDF Advanced Electronic Signatures) is a set of restrictions and ex
 ```
 "SignRequest": {
         ...
-        "OptionalInputs": {
-            ...
-            "SignatureType": "urn:ietf:rfc:3369",
-            "sc.SignatureStandard" : "PAdES",
-            ...
+      "OptionalInputs" : {
+      "AddTimestamp" : {
+        "@Type" : "urn:ietf:rfc:3161"
+      },
+      "AdditionalProfile" : [http://ais.swisscom.ch/1.0/profiles/batchprocessing, "urn:oasis:names:tc:dss:1.0:profiles:timestamping", http://ais.swisscom.ch/1.0/profiles/ondemandcertificate, "urn:oasis:names:tc:dss:1.0:profiles:asynchronousprocessing", http://ais.swisscom.ch/1.1/profiles/redirect ],
+      "ClaimedIdentity" : {
+        "Name" : "ais-90days-trial-withRAService:OnDemand-Advanced"
+      },
+      "SignatureType" : "urn:ietf:rfc:3369",
+      "sc.AddRevocationInformation" : {
+        "@Type" : "BOTH"
+      },
+      "sc.CertificateRequest" : {
+        "sc.DistinguishedName" : "cn=TEST Peter Amrhyn, givenname=Peter, surname=Amrhyn, c=CH, serialnumber=RAS5b4c4cc656c7480009281eff",
+        "sc.StepUpAuthorisation" : {
+          "sc.Phone" : {
+            "sc.Language" : "en",
+            "sc.MSISDN" : "41799452016",
+            "sc.Message" : "Please confirm the signing of the tax document"
+          }
         }
-        "AddTimestamp": {
-            "@Type": "urn:ietf:rfc:3161"
-        },
-        "sc.AddRevocationInformation": {}
+      }
+    }
 }
 ```
 
