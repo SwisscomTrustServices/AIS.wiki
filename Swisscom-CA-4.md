@@ -18,7 +18,7 @@ The sample numbers below should reflect the impact in the signature size in foll
 
 Both the new issuing CAs and the new Timestamp service have an impact on the size of the signature. 
 
-**These are no longer in service. Should not be used anymore.**
+**This CA is no longer in service. The values in the table below should not be used anymore.**
 ###  1. Swisscom CA 2 with Timestamp Service Swisscom TSA 3 ###
 | Signature Type | Issuing CA | Root CA | Timestamp Service | Signature Size |
 | -------------- |:----------:| :------:| ----------------- | -------------- |
@@ -27,7 +27,7 @@ Both the new issuing CAs and the new Timestamp service have an impact on the siz
 | Personal Qualified | Diamant CA 2 | Root CA 2 | TSA 3 | 12964 |
 | Timestamp | TSS CA 2 | Root CA 2 | TSA 3 | 8760 |
 
-**These are no longer in service. Should not be used anymore.**
+**This CA is no longer in service. The values in the table below should not be used anymore.**
 ### 2. Swisscom CA 2 with Timestamp Service Swisscom TSU 4.1 ###
 | Signature Type | Issuing CA | Root CA | Timestamp Service | Signature Size |
 | -------------- |:----------:| :------:| ----------------- | -------------- |
@@ -37,6 +37,7 @@ Both the new issuing CAs and the new Timestamp service have an impact on the siz
 
 "Timestamp" row omitted on this table since it's equal to the one in the last table.
 
+**This CA in combination with the TSA 3 is no longer in service. The values in the table below should not be used anymore.**
 ### 3. Swisscom CA 4 with Timestamp Service Swisscom TSA 3 ###
 | Signature Type | Issuing CA | Root CA | Timestamp Service | Signature Size |
 | -------------- |:----------:| :------:| ----------------- | -------------- |
