@@ -51,15 +51,15 @@ Both the new issuing CAs and the new Timestamp service have an impact on the siz
 ### 4. Swisscom CA 4 with new Timestamp Service Swisscom TSU 4.1 ###
 | Signature Type | Issuing CA | Root CA | Timestamp Service | Signature Size |
 | -------------- |:----------:| :------:| ----------------- | -------------- |
-| Organization Advanced | Saphir CA 4 | Root CA 4 | TSU 4.1 | 17921 |
-| Organization Qualified | Diamant CA 4 | Root CA 4 | TSU 4.1 | 18288 |
-| Personal Advanced | Saphir CA 4 | Root CA 4 | TSU 4.1 | 18344 |
-| Personal Qualified | Diamant CA 4 | Root CA 4 | TSU 4.1 | 18644 |
-| Timestamp | TSS CA 4.1 | Root CA 4 | TSU 4.1 | 12134 |
+| Organization Advanced | Saphir CA 4 | Root CA 4 | TSU 4.1 | 22921 |
+| Organization Qualified | Diamant CA 4 | Root CA 4 | TSU 4.1 | 23288 |
+| Personal Advanced | Saphir CA 4 | Root CA 4 | TSU 4.1 | 23344 |
+| Personal Qualified | Diamant CA 4 | Root CA 4 | TSU 4.1 | 23644 |
+| Timestamp | TSS CA 4.1 | Root CA 4 | TSU 4.1 | 15134 |
 
 Comparing the first an the fourth tables, we observe an increment of:
-* around 3 000 bytes for the timestamp
-* around 5 000 bytes for the signatures
+* around 6 000 bytes for the timestamp
+* around 10 000 bytes for the signatures
 
 Taking as a reference the Swisscom All-In Signing iText samples available under these Github account, the client implementation estimates a size of 30 000 bytes for CMS signatures and 15 000 bytes for timestamps. These numbers still work with the increased sizes. However, it's up to the reader to decide if the estimated sized should be increased accordingly in the source code of the client implementation or not.
 
