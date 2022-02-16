@@ -12,3 +12,6 @@ Welcome to the Swisscom's All-In Signing Service wiki!
 ## PAdES Long-Term Validation
 [PAdES Long Term Validation](https://github.com/SwisscomTrustServices/AIS/wiki/PAdES-Long-Term-Validation)
 
+## Technical Webinar for Partners
+[Technical Webinar for Partners](tba)
+
