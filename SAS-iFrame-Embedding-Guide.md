@@ -120,7 +120,7 @@ The following table lists all the possible codes sent by SAS, as part of the eve
 Note: the Post Message API makes use of a domain under which the messages are sent. The sending client (in our case SAS) should set a domain, and the receiving party (in our case the embedding client) should check the domain. Since SAS can be embedded under any domain, the Post Messages sent by SAS have a wildcard domain ("*"), and the receiving party is not required to validate it.
 
 ## Mobile native app embed
-The SAS web application can be embedded in a mobile native app, via the use of an internal WebView. Both Android and iOS applications sport a similar component, which allows the native application to open the SAS web app inside its own running context.  
+The SAS web application can be embedded in a mobile native app, via the use of an internal WebView. Both Android and iOS applications suport a similar component, which allows the native application to open the SAS web app inside its own running context.  
 
 While there are a couple of ways in which the internal WebView of a native app can learn and control the web app, the following approach is recommended for the native app to learn what the SAS web application is actually doing in the internal WebView: 
 1. Make the native app register as a listener of the WebView's URL changing events 
