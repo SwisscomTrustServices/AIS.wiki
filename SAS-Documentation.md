@@ -1,16 +1,17 @@
 ## Introduction
 
+In order to integrate SAS 2factor authenticator, you have to use it as iframe. The link can be customised as described in the following chapters.
 
 ## SAS Features
 
-
+The folloing SAS Features are supported and can be configured by using url parameters.
 
 ### URL Parameters
 Upon request from Swisscom’s All-In Signing service (AIS), the Signature Activation Service (SAS) generates an URL where the browser should be sent to, in order to authenticate the end user and create the final signature. The overall experience and behaviour of SAS can be customized using a set of request parameters that can be added to the generated SAS URL.
 The following sections describe each of these parameters, their usage and the resulting behaviour.
 
-### WithLogo 
-The withLogo parameter can be used to display the Swisscom logo on each page of the SAS authentication wizard. The value is a boolean (“true”/”false”) and if omitted is “false”.
+1. WithLogo 
+The withLogo parameter can be used to display the Swisscom logo or Custom logo (depending to the next parameter) on each page of the SAS authentication wizard. The value is a boolean (“true”/”false”) and if omitted is “false”.
 An initial SAS URL such as 
 ```
 http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
@@ -26,6 +27,18 @@ The following screenshot shows the SAS page with withLogo=false (or missing):
 The following screenshot shows the SAS page with withLogo=true:
 
 [[/images/iFrameGuide_2.png]]
+
+2. WithLogoSrc
+The withLogoSrc parameter can be used together with the previous parameter to provide a link to your logo that appear in all SAS pages. The value is a url encoded link.
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&withLogo=true&withLogoSrc=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2021%2F09%2FSwisscom-Logo.jpg
+```
+
 
 ### WithClose
 The withClose parameter customizes the handling of the final step in the SAS authentication and signature flow, either for error cases or the successful authentication and signature case. Since the SAS web application can be emdedded in an iFrame, for example, the client might need to customize the way SAS is behaving with regards to closing the window and notifying the embedding client about the finish of the SAS flow.
