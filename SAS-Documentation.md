@@ -39,8 +39,12 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&withLogo=true&withLogoSrc=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2021%2F09%2FSwisscom-Logo.jpg
 ```
 
+3. LogoWitdh
+The logoWidth parameter customize the width of the provider logo. It supports values from column E in the table: /
 
-### WithClose
+
+
+3. WithClose
 The withClose parameter customizes the handling of the final step in the SAS authentication and signature flow, either for error cases or the successful authentication and signature case. Since the SAS web application can be emdedded in an iFrame, for example, the client might need to customize the way SAS is behaving with regards to closing the window and notifying the embedding client about the finish of the SAS flow.
 The withClose parameter is a boolean parameter, with values “true”/”false” and, if omitted, “true”. The following behaviour is implemented by SAS, based on the value of this parameter:
 * “true” or missing: SAS displays the “Close” and “Continue” buttons, in case of error and, respectively, authentication and signature success. When the user clicks on either of these buttons, if SAS is running as standalone web page (in its own window or tab), SAS attempts at closing the current window or tab. If SAS detects that it is running in an iFrame, then it sends a Post Message to the embedding client and does not attempt to close the current window (as it is normally impossible to do it). See the Post Message API section below for more details on the communication with an embedding client.
@@ -59,7 +63,7 @@ The following screenshot shows the SAS success page with withClose=true (or miss
 
 The following screenshot shows the SAS success page with withClose=false:
 [[/images/iFrameGuide_4.png]]
-
+________________________________________________________________________________________________________________
 ## iFrame
 The SAS web application can be either called in a standalone window/tab or can be invoked in an embedded iFrame. The latter option is more suitable for clients that want to show SAS in a particular area of their website, maintaining this way the overall look and feel and not disrupting the client’s web application flow too much.
 SAS is perfectly capable of running in an iFrame, in almost any size combination. Moreover, SAS is compatible and supports any 3rd party content blocking policy, therefore running fine in any browser configuration (i.e. with or without session cookies).
@@ -156,3 +160,5 @@ While there are a couple of ways in which the internal WebView of a native app c
     d. None of the cases above happens: the transaction is not yet finished
 
 Check also the chapter above (PostMessage API) for a description of all the values that the postCode URL parameter can take.
+
+***
