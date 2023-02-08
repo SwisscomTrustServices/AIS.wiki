@@ -40,11 +40,138 @@ http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass
 ```
 
 3. LogoWitdh
-The logoWidth parameter customize the width of the provider logo. It supports values from column E in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx)
+The logoWidth parameter customize the width of the provided logo. It supports values from column E in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value set, 80px are used as default.
 
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&logoWidth=110
+```
 
+4. LogoHeight
+The logoHeight parameter customize the height of the provided logo. It supportes values from column F in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value set, 76px is used as default.
 
-3. WithClose
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&logoHeight=90
+```
+
+5. LogoMarginTop
+The logoMarginTop parameter customize the distance from the top of the iframe to the logo. It supports value from column G in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value is set, 0px is used by default.
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&logoMargintop=10
+```
+
+6. LogoMarginBottom
+The logoMarginTop parameter customize the distance from the bottom ofthe logo to the text in iframe. It supports value from column H in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value is set, no value is used as default.
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&logoMarginBottom=-30
+```
+
+7. BackgroundColor
+The backgroundColor parameter customize the background color of pages from SAS wizard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php).
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&backgroundColor=blue
+```
+
+8. TextColor
+The textColor parameter customize the color of the text (except exception text) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php).
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&textColor=blue
+```
+
+9. ButtonBackgroundColor
+The buttonBackgroundColor parameter customize the color of button (primary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&buttonBackgroundColor=blue
+```
+
+10. ButtonTextColor
+The buttonTextColor parameter customize the color of the text from button (primary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&buttontextColor=white
+```
+
+11. SecondaryButtonBackgroundColor
+The secondaryButtonBackgroundColor parameter customize the color of the button (secondary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&secondaryButtonBackgroundColor=blue
+```
+
+12. SecondaryButtonTextColor
+The secondaryButtonTextColor parameter customize the color of the text from button (secondary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Font Family](https://www.cssfontstack.com/)
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&secondaryButtonTextColor=black
+```
+
+13. CustomFontFamily
+The customFontFamily parameter customize the color of the text from button (secondary buttons) on all pages of the SAS wizzard. It supports value from column C in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&customFontFamily=arial
+```
+
+14. WithClose
 The withClose parameter customizes the handling of the final step in the SAS authentication and signature flow, either for error cases or the successful authentication and signature case. Since the SAS web application can be emdedded in an iFrame, for example, the client might need to customize the way SAS is behaving with regards to closing the window and notifying the embedding client about the finish of the SAS flow.
 The withClose parameter is a boolean parameter, with values “true”/”false” and, if omitted, “true”. The following behaviour is implemented by SAS, based on the value of this parameter:
 * “true” or missing: SAS displays the “Close” and “Continue” buttons, in case of error and, respectively, authentication and signature success. When the user clicks on either of these buttons, if SAS is running as standalone web page (in its own window or tab), SAS attempts at closing the current window or tab. If SAS detects that it is running in an iFrame, then it sends a Post Message to the embedding client and does not attempt to close the current window (as it is normally impossible to do it). See the Post Message API section below for more details on the communication with an embedding client.
@@ -63,7 +190,9 @@ The following screenshot shows the SAS success page with withClose=true (or miss
 
 The following screenshot shows the SAS success page with withClose=false:
 [[/images/iFrameGuide_4.png]]
-________________________________________________________________________________________________________________
+
+
+
 ## iFrame
 The SAS web application can be either called in a standalone window/tab or can be invoked in an embedded iFrame. The latter option is more suitable for clients that want to show SAS in a particular area of their website, maintaining this way the overall look and feel and not disrupting the client’s web application flow too much.
 SAS is perfectly capable of running in an iFrame, in almost any size combination. Moreover, SAS is compatible and supports any 3rd party content blocking policy, therefore running fine in any browser configuration (i.e. with or without session cookies).
