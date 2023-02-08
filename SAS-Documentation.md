@@ -40,7 +40,7 @@ http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass
 ```
 
 3. LogoWitdh
-The logoWidth parameter customize the width of the provider logo. It supports values from column E in the table: /
+The logoWidth parameter customize the width of the provider logo. It supports values from column E in the table: /sas/documentation/SAS new parameters.xlsx
 
 
 
