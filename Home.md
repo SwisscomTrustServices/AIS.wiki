@@ -1,7 +1,7 @@
 Welcome to the Swisscom's All-In Signing Service wiki!
 
 ## Signature Activation Service (SAS) Integration Guide
-[iFrame Embedding Guide](https://github.com/SwisscomTrustServices/AIS/wiki/"SAS Documentation")
+[iFrame Embedding Guide](https://github.com/SwisscomTrustServices/AIS/wiki/SAS-Documentation)
 
 ## Swisscom CA 4
 [Swisscom CA 4](https://github.com/SwisscomTrustServices/AIS/wiki/Swisscom-CA-4)
