@@ -6,7 +6,7 @@ In order to integrate SAS 2factor authenticator, you have to use it as iframe. T
 
 The folloing SAS Features are supported and can be configured by using url parameters.
 
-### URL Parameters
+**URL Parameters**
 Upon request from Swisscom’s All-In Signing service (AIS), the Signature Activation Service (SAS) generates an URL where the browser should be sent to, in order to authenticate the end user and create the final signature. The overall experience and behaviour of SAS can be customized using a set of request parameters that can be added to the generated SAS URL.
 The following sections describe each of these parameters, their usage and the resulting behaviour.
 
@@ -193,7 +193,7 @@ The following screenshot shows the SAS success page with withClose=false:
 
 
 
-## iFrame
+**iFrame**
 The SAS web application can be either called in a standalone window/tab or can be invoked in an embedded iFrame. The latter option is more suitable for clients that want to show SAS in a particular area of their website, maintaining this way the overall look and feel and not disrupting the client’s web application flow too much.
 SAS is perfectly capable of running in an iFrame, in almost any size combination. Moreover, SAS is compatible and supports any 3rd party content blocking policy, therefore running fine in any browser configuration (i.e. with or without session cookies).
 To embed SAS in an iFrame, a client needs first to obtain the SAS URL, by calling AIS and requesting a new user authentication (nothing special here, this is the same initial step as with running SAS in a standalone window/tab). Once the URL is obtained, a client can use the HTML and JavaScript code below to embed SAS in an iFrame:
@@ -225,7 +225,7 @@ _**The script above needs to be implemented by customer that integrate SAS ifram
 The JavaScript code above registers an event listener for messages sent by SAS (see the Post Message API section below for more information). This part is entirely optional. No JavaScript error is raised if this part is omitted. The actual handling of a SAS event is up to the client (e.g. navigate to some Success/Error page, display a message to the user, close the windows, etc).
 The actual embedding of SAS in an iFrame is pretty simple. The client can use CSS to customize how the iFrame looks and what dimensions it has.
 
-## iFrame sandbox
+**iFrame sandbox**
 The iFrame element that embeds SAS can be configured to run SAS in a sandboxed environment. For this, SAS requires a special sandbox policy configuration, with the following value:
 ```
 <body> 
@@ -245,7 +245,7 @@ The policy is required in this form because:
 * "allow-scripts": SAS uses JavaScript to perform client-side validation (there is also server-side validation) and to move the user to the next step 
 * "allow-same-origin": SAS loads JavaScript files and other resources from its own domain, which will, in most cases, be different than the domain of the application that is embedding SAS.
 
-## Post Message API
+**Post Message API**
 For cases when the SAS web application is embedded in an iFrame or managed window, the SAS web application makes use of the Post Message JavaScript API to communicate with the embedding client and notify it when the SAS flow has finished with success or error. In case of an error, there is also some info on the reason why the flow finished with error. 
 The embedding client has the chance to listen to these messages and act on them: resume its internal flow and/or close the managed window, close the iFrame or take the user to some different page.
 The following JavaScript sample code show how an embedding client can register itself to Post Messages sent by SAS:
@@ -277,7 +277,7 @@ The following table lists all the possible codes sent by SAS, as part of the eve
 
 Note: the Post Message API makes use of a domain under which the messages are sent. The sending client (in our case SAS) should set a domain, and the receiving party (in our case the embedding client) should check the domain. Since SAS can be embedded under any domain, the Post Messages sent by SAS have a wildcard domain ("*"), and the receiving party is not required to validate it.
 
-## Mobile native app embed
+**Mobile native app embed**
 The SAS web application can be embedded in a mobile native app, via the use of an internal WebView. Both Android and iOS applications suport a similar component, which allows the native application to open the SAS web app inside its own running context.  
 
 While there are a couple of ways in which the internal WebView of a native app can learn and control the web app, the following approach is recommended for the native app to learn what the SAS web application is actually doing in the internal WebView: 
@@ -297,8 +297,9 @@ Check also the chapter above (PostMessage API) for a description of all the valu
 
 _**The script above needs to be implemented by customer that integrate SAS ifram, in order to be notified at the end of the flow.**_
 
-***
 
 ## Conclusion
 
 This is the current list of SAS iframe wizard supported features. 
+
+***
