@@ -298,3 +298,7 @@ Check also the chapter above (PostMessage API) for a description of all the valu
 _**The script above needs to be implemented by customer that integrate SAS ifram, in order to be notified at the end of the flow.**_
 
 ***
+
+## Conclusion
+
+This is the current list of SAS iframe wizard supported features. 
