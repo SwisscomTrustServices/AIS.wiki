@@ -4,7 +4,7 @@ In order to integrate SAS authenticator in the customer signing flow you have to
 
 ## Available Features
 
-The folloing SAS Features are supported and can be configured by using url parameters.
+The folloing SAS Features are supported and can be configured by using various URL parameters. The supported URL parameters are described in the next subsections.
 
 #### GUI Customisation
 Upon request from Swisscom’s All-In Signing service (AIS), the Signature Activation Service (SAS) generates an URL where the browser should be sent to, in order to authenticate the end user and create the final signature. The overall experience and behaviour of SAS can be customized using a set of request parameters that can be added to the generated SAS URL.
