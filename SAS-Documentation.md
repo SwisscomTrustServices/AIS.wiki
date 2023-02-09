@@ -295,4 +295,6 @@ While there are a couple of ways in which the internal WebView of a native app c
 
 Check also the chapter above (PostMessage API) for a description of all the values that the postCode URL parameter can take.
 
+_**The script above needs to be implemented by customer that integrate SAS ifram, in order to be notified at the end of the flow.**_
+
 ***
