@@ -1,12 +1,12 @@
 ## Introduction
 
-In order to integrate SAS authenticator in the customer signing flow you have to use it as iFrame. The wiki page documents a list of features which are supported by the SAS application. Please note that 4 of this features need work from implementator side and additional source code has to be added in his application such that the feature can be used. Finallu, note that the text below contains a note text describing this.
+In order to integrate SAS authenticator in the customer signing flow you have to integrate with the SAS iFrame based GUI. This wiki page documents a list of features which are supported by the SAS application. Please note that 4 of these features need work from implementator side and additional source code has to be added in his application such that the feature can be used. Finally, note that the text below contains a note text describing this requirement.
 
 ## Available Features
 
 The folloing SAS Features are supported and can be configured by using various URL parameters. The supported URL parameters are described in the next subsections.
 
-#### GUI Customisation
+#### GUI Customization
 Upon request from Swisscom’s All-In Signing service (AIS), the Signature Activation Service (SAS) generates an URL where the browser should be sent to, in order to authenticate the end user and create the final signature. The overall experience and behaviour of SAS can be customized using a set of request parameters that can be added to the generated SAS URL.
 The following sections describe each of these parameters, their usage and the resulting behaviour.
 
