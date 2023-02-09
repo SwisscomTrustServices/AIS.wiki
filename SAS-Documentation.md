@@ -1,6 +1,6 @@
 ## Introduction
 
-In order to integrate SAS 2factor authenticator, you have to use it as iframe. The link can be customised as described in the following chapters.
+In order to integrate SAS authenticator in the customer signing flow you have to use it as iFrame. The wiki page documents a list of features which are supported by the SAS application. Please note that 3 of this features need work from implementator side and additional source code has to be added in his application such that the feature can be used.
 
 ## SAS Features
 
@@ -300,6 +300,6 @@ _**The script above needs to be implemented by customer that integrate SAS ifram
 
 ## Conclusion
 
-This is the current list of SAS iframe wizard supported features. 
+This is the current list of SAS features (GUI, flow, etc.). Additional features which will be developed in the future, will be documented on this GitHub wiki page.
 
 ***
