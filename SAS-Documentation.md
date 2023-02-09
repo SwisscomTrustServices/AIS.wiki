@@ -219,7 +219,8 @@ To embed SAS in an iFrame, a client needs first to obtain the SAS URL, by callin
     </div>
 </body>
 ```
-### The script above needs to be implemented by customer that integrate SAS ifram, in order to be notified at the end of the flow.
+
+_**The script above needs to be implemented by customer that integrate SAS ifram, in order to be notified at the end of the flow.**_
 
 The JavaScript code above registers an event listener for messages sent by SAS (see the Post Message API section below for more information). This part is entirely optional. No JavaScript error is raised if this part is omitted. The actual handling of a SAS event is up to the client (e.g. navigate to some Success/Error page, display a message to the user, close the windows, etc).
 The actual embedding of SAS in an iFrame is pretty simple. The client can use CSS to customize how the iFrame looks and what dimensions it has.
@@ -237,6 +238,8 @@ The iFrame element that embeds SAS can be configured to run SAS in a sandboxed e
     </div> 
 </body>
 ```
+_**The script above needs to be implemented by customer that integrate SAS ifram, in order to be notified at the end of the flow.**_
+
 The policy is required in this form because: 
 * "allow-form": SAS uses forms to transfer data from one step to another 
 * "allow-scripts": SAS uses JavaScript to perform client-side validation (there is also server-side validation) and to move the user to the next step 
@@ -260,6 +263,7 @@ The following JavaScript sample code show how an embedding client can register i
     }, false);
 </script>
 ```
+_**The script above needs to be implemented by customer that integrate SAS ifram, in order to be notified at the end of the flow.**_
 
 The following table lists all the possible codes sent by SAS, as part of the event.data field:
 
