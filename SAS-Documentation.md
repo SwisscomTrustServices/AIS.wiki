@@ -300,6 +300,6 @@ _**Note: the functionality described above needs to be implemented by the custom
 
 ## Conclusion
 
-This is the current list of SAS features (GUI, flow, etc.). Additional features which will be developed in the future, will be documented on this GitHub wiki page.
+This is the current list of SAS (GUI, flow, event handling, post messages, etc.)features . Additional features which will be developed in the future, will be documented on this GitHub wiki page.
 
 ***
