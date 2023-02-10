@@ -1,6 +1,6 @@
 ## Introduction
 
-In order to integrate SAS authenticator in the customer signing flow you have to integrate with the SAS iFrame based GUI. This wiki page documents a list of features which are supported by the SAS application. Please note that 4 of these features need work from implementator side and additional source code has to be added in his application such that the feature can be used. Finally, note that the text below contains a note text describing this requirement.
+In order to integrate the SAS authenticator with the customer signing flow, the customer has to integrate his application with the iFrame based GUI of SAS. This wiki page documents the list of features which are supported by the SAS authenticator. Please note that 4 of these features need work from implementator/customer side and additional source code has to be added in the customer application such that the feature can be used. Finally, note that the text below contains a note text describing this requirement.
 
 ## Available Features
 
