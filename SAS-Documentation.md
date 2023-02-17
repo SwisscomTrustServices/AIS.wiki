@@ -220,7 +220,7 @@ To embed SAS in an iFrame, a client needs first to obtain the SAS URL, by callin
 </body>
 ```
 
-_**Note: the script from above needs to be implemented by customer that integrate SAS ifram, in order to use the provided SAS functionality**_
+_**Note: the script from above needs to be implemented by the user in his application, in order to use the provided SAS functionality**_
 
 The JavaScript code above registers an event listener for messages sent by SAS (see the Post Message API section below for more information). This part is entirely optional. No JavaScript error is raised if this part is omitted. The actual handling of a SAS event is up to the client (e.g. navigate to some Success/Error page, display a message to the user, close the windows, etc).
 The actual embedding of SAS in an iFrame is pretty simple. The client can use CSS to customize how the iFrame looks and what dimensions it has.
@@ -238,7 +238,7 @@ The iFrame element that embeds SAS can be configured to run SAS in a sandboxed e
     </div> 
 </body>
 ```
-_**Note: the script from above needs to be implemented by customer that integrate SAS ifram, in order to use the provided SAS functionality**_
+_**Note: the script from above needs to be implemented by the user in his application, in order to use the provided SAS functionality**_
 
 The policy is required in this form because: 
 * "allow-form": SAS uses forms to transfer data from one step to another 
@@ -263,7 +263,7 @@ The following JavaScript sample code show how an embedding client can register i
     }, false);
 </script>
 ```
-_**Note: the script from above needs to be implemented by customer that integrate SAS ifram, in order to use the provided SAS functionality**_
+_**Note: the script from above needs to be implemented by the user in his application, in order to use the provided SAS functionality**_
 
 The following table lists all the possible codes sent by SAS, as part of the event.data field:
 
@@ -295,7 +295,7 @@ While there are a couple of ways in which the internal WebView of a native app c
 
 Check also the chapter above (PostMessage API) for a description of all the values that the postCode URL parameter can take.
 
-_**Note: the functionality described above needs to be implemented by the customer in his mobile application.**_
+_**Note: the functionality described above needs to be implemented by the user in his mobile application in oder to inform the mobile app Webview how to navigate between different GUI screens.**_
 
 
 ## Conclusion
