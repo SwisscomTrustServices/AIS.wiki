@@ -10,7 +10,7 @@ The folloing SAS Features are supported and can be configured by using various U
 Upon request from Swisscom’s All-In Signing service (AIS), the Signature Activation Service (SAS) generates an URL where the browser should be sent to, in order to authenticate the end user and create the final signature. The overall experience and behaviour of SAS can be customized using a set of request parameters that can be added to the generated SAS URL.
 The following sections describe each of these parameters, their usage and the resulting behaviour.
 
-1. **WithLogo **(not available as of 21.02.2023)
+1. **WithLogo** (not available as of 21.02.2023)
 The withLogo parameter can be used to display the Swisscom logo or Custom logo (depending to the next parameter) on each page of the SAS authentication wizard. The value is a boolean (“true”/”false”) and if omitted is “false”.
 An initial SAS URL such as 
 ```
