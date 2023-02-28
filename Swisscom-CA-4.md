@@ -61,5 +61,5 @@ Comparing the first an the fourth tables above, we observe an increment of:
 * around 6 000 bytes for the timestamp
 * around 10 000 bytes for the signatures
 
-In more detail, the CMS signatures are in binary format and require a minimum reserved space of 30000 bytes to embed the signature including necessary information for long term validation. Please note that the size of PEM format can be bigger. Timestamps require at least 15000 bytes. Note that these numbers still work with increased sizes. However, it is up to the reader to decide if the estimated sized should be increased accordingly in the source code of the client implementation or not. 
+In more detail, the CMS signatures are in binary format and require a minimum reserved space of 30000 bytes to embed the signature including necessary information for long term validation. Please note that the size of PEM format can be larger. Timestamps require at least 15000 bytes. Note that these numbers still work with increased sizes. However, it is up to the reader to decide if the estimated sized should be increased accordingly in the source code of the client implementation.
 
