@@ -4,7 +4,7 @@ Welcome to the Swisscom's All-In Signing Service wiki!
 [SAS Features Documentation](https://github.com/SwisscomTrustServices/AIS/wiki/SAS-Documentation)
 
 ## AIS ETSI OpenAPI specification
-[AIS ETSI Endpoint](tba)
+[AIS ETSI Endpoint](https://github.com/SwisscomTrustServices/AIS/blob/master/OpenAPI%20ETSI%20interface%20documentation.yaml)
 
 ## Swisscom CA 4
 [Swisscom CA 4](https://github.com/SwisscomTrustServices/AIS/wiki/Swisscom-CA-4)
