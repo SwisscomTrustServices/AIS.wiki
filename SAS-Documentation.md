@@ -2,6 +2,9 @@
 
 In order to integrate the SAS authenticator with the customer signing flow, the customer has to integrate his application with the iFrame based GUI of SAS. This wiki page documents the list of features which are supported by the SAS authenticator. Please note that 4 of these features need work from implementator/customer side and additional source code has to be added in the customer application such that the feature can be used. Finally, note that the text below contains a note text describing this requirement.
 
+The SAs based signing flow GUI screens are available here.
+https://github.com/SwisscomTrustServices/AIS/blob/master/SAS%20based%20signing%20flow.pdf
+
 ## Available Features
 
 The folloing SAS Features are supported and can be configured by using various URL parameters. The supported URL parameters are described in the next subsections.
