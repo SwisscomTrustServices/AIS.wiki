@@ -269,13 +269,15 @@ _**Note: the script from above needs to be implemented by the user in his applic
 
 The following table lists all the possible codes sent by SAS, as part of the event.data field:
 
+Be aware that the postmessages in the list below mention the status of the authentication application (SAS) and do not comunicate the status of the signature service!
+
 | Code  | Description |
 | ------------- | ------------- |
-| sas-success  | SAS flow finished successfully. The signature has been communicated back to AIS and then back to the client’s backend. |
-| sas-error-authentication-failed | SAS flow error, authentication of the user failed (too many wrong password attemps, too many wrong OTP attempts). |
-| sas-error-invalid-transaction-token | SAS flow error, invalid transaction token/URL. The user might have waited too long and the transaction expired. |
-| sas-error-user-cancelled  |  SAS flow error, user decided to actively cancel the transaction. |
-| sas-error-general  |  SAS flow error. Any other error goes here, reason might be known or unknown (e.g. internal server error). |
+| sas-success |Authentication flow finished successfully. Authentication status was successfully sent back to the signing service.|
+| sas-error-authentication-failed | Authentication flow error, authentication of the user failed because there were more than 3 wrong password/SMS Code (OTP) entering attempts.|
+| sas-error-invalid-transaction-token | Authentication flow error, invalid transaction token/URL. Reason 1: The user waited more than 8 minutes to enter the password/SMS code and the transaction expired. Reason 2: An invalid token was provided in the consent URL.|
+| sas-error-user-cancelled  |  Authentication flow error, user decided to actively cancel the transaction by pressing the cancel button. |
+| sas-error-general  |  Authentication flow error. Any other error goes here, the reason is unknown. (e.g., internal server error). |
 
 Note: the Post Message API makes use of a domain under which the messages are sent. The sending client (in our case SAS) should set a domain, and the receiving party (in our case the embedding client) should check the domain. Since SAS can be embedded under any domain, the Post Messages sent by SAS have a wildcard domain ("*"), and the receiving party is not required to validate it.
 
