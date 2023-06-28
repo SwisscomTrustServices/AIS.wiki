@@ -23,12 +23,12 @@ http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass
 The withProgressBar can be set to true than the progress bar will be displayed and for false the progress bar will be not displayed.
 
 0. **WithProgressbarColor**
-The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expired should be customizable. There are use cases where customers want to display the progress bar in a certain color. The list of supported colors is the same as the list for text colors.
+The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expired should be customizable. There are use cases where customers want to display the progress bar in a certain combination color. There are two parameters that can be set for progress line color and progress background color. The list of supported colors is the same as the list for text colors.
 https://www.w3schools.com/cssref/css_colors.php
 
 Configuration:
 ```
-http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&withProgressBarColor=blue
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&progressBarLineColor=blue&progressBarBackgroundColor=peru
 ```
 The withProgressBarColor can be set to blue or any other supported color. The set of colors to customize the 
 
