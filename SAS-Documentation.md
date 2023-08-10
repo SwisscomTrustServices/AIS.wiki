@@ -13,7 +13,7 @@ The folloing SAS Features are supported and can be configured by using various U
 Upon request from Swisscom’s All-In Signing service (AIS), the Signature Activation Service (SAS) generates an URL where the browser should be sent to, in order to authenticate the end user and create the final signature. The overall experience and behaviour of SAS can be customized using a set of request parameters that can be added to the generated SAS URL.
 The following sections describe each of these parameters, their usage and the resulting behaviour.
 
--1. **WithProgressBar**
+1. **WithProgressBar**
 The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expires should be made visible or not. There are use cases where customers do not want to see the progress bar.
 
 Configuration:
@@ -22,15 +22,25 @@ http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass
 ```
 The withProgressBar can be set to true than the progress bar will be displayed and for false the progress bar will be not displayed.
 
-0. **WithProgressbarColor**
+2. **progressBarLineColor**
 The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expired should be customizable. There are use cases where customers want to display the progress bar in a certain combination color. There are two parameters that can be set for progress line color and progress background color. The list of supported colors is the same as the list for text colors.
 https://www.w3schools.com/cssref/css_colors.php
 
 Configuration:
 ```
-http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&progressBarLineColor=blue&progressBarBackgroundColor=peru
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&**progressBarLineColor**=blue&progressBarBackgroundColor=peru
 ```
-The withProgressBarColor can be set to blue or any other supported color. The set of colors to customize the 
+The progressBarLineColor can be set to blue or any other supported color. The set of colors to customize the 
+
+3. **progressBarBackgroundColor**
+The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expired should be customizable. There are use cases where customers want to display the progress bar in a certain combination color. There are two parameters that can be set for progress line color and progress background color. The list of supported colors is the same as the list for text colors.
+https://www.w3schools.com/cssref/css_colors.php
+
+Configuration:
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&progressBarLineColor=blue&**progressBarBackgroundColor**=peru
+```
+The progressBarLineColor can be set to blue or any other supported color. The set of colors to customize the 
 
 1. **WithLogo**
 The withLogo parameter can be used to display the Swisscom logo or Custom logo (depending to the next parameter) on each page of the SAS authentication wizard. The value is a boolean (“true”/”false”) and if omitted is “false”.
