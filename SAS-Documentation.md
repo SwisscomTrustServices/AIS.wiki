@@ -13,36 +13,36 @@ The folloing SAS Features are supported and can be configured by using various U
 Upon request from Swisscom’s All-In Signing service (AIS), the Signature Activation Service (SAS) generates an URL where the browser should be sent to, in order to authenticate the end user and create the final signature. The overall experience and behaviour of SAS can be customized using a set of request parameters that can be added to the generated SAS URL.
 The following sections describe each of these parameters, their usage and the resulting behaviour.
 
-1. **WithProgressBar**
+1. **With progress bar**
 The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expires should be made visible or not. There are use cases where customers do not want to see the progress bar.
 
 Configuration:
 ```
 http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&withProgressBar=true
 ```
-The withProgressBar can be set to true than the progress bar will be displayed and for false the progress bar will be not displayed.
+The **withProgressBar** parameter can be set to true (which is also default value, so seting it to true is optional) than the progress bar will be displayed and for **false** the progress bar will be not displayed.
 
-2. **progressBarLineColor**
+2. **Progress bar line color**
+The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expired should be customizable. There are use cases where customers want to display the progress bar in a certain combination color. There are two parameters that can be set for progress line color and progress background color, mentioned at point 1 and 2. The list of supported colors is the same as the list for text colors.
+https://www.w3schools.com/cssref/css_colors.php
+
+Configuration:
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&progressBarLineColor=blue
+```
+The **progressBarLineColor** can be set to blue or any other supported color. The set of colors to customize the 
+
+3. **Progress bar background color**
 The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expired should be customizable. There are use cases where customers want to display the progress bar in a certain combination color. There are two parameters that can be set for progress line color and progress background color. The list of supported colors is the same as the list for text colors.
 https://www.w3schools.com/cssref/css_colors.php
 
 Configuration:
 ```
-http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&**progressBarLineColor**=blue&progressBarBackgroundColor=peru
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&progressBarBackgroundColor=peru
 ```
-The progressBarLineColor can be set to blue or any other supported color. The set of colors to customize the 
+The **progressBarLineColor** can be set to blue or any other supported color. The set of colors to customize the 
 
-3. **progressBarBackgroundColor**
-The progress bar used in the SAS GUI to display the remaining time until the session time in SAS expired should be customizable. There are use cases where customers want to display the progress bar in a certain combination color. There are two parameters that can be set for progress line color and progress background color. The list of supported colors is the same as the list for text colors.
-https://www.w3schools.com/cssref/css_colors.php
-
-Configuration:
-```
-http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&progressBarLineColor=blue&**progressBarBackgroundColor**=peru
-```
-The progressBarLineColor can be set to blue or any other supported color. The set of colors to customize the 
-
-1. **WithLogo**
+4. **With logo**
 The withLogo parameter can be used to display the Swisscom logo or Custom logo (depending to the next parameter) on each page of the SAS authentication wizard. The value is a boolean (“true”/”false”) and if omitted is “false”.
 An initial SAS URL such as 
 ```
@@ -60,7 +60,7 @@ The following screenshot shows the SAS page with withLogo=true:
 
 [[/images/iFrameGuide_2.png]]
 
-2. **WithLogoSrc**
+5. **With logo src**
 The withLogoSrc parameter can be used together with the previous parameter to provide a link to your logo that appear in all SAS pages. The value is a url encoded link.
 An initial SAS URL such as 
 ```
@@ -71,7 +71,7 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&withLogo=true&withLogoSrc=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2021%2F09%2FSwisscom-Logo.jpg
 ```
 
-3. **LogoWitdh** 
+6. **Logo witdh** 
 The logoWidth parameter customize the width of the provided logo. It supports values from column E in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value set, 80px are used as default.
 
 An initial SAS URL such as 
@@ -83,8 +83,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&logoWidth=110
 ```
 
-4. **LogoHeight** 
-The logoHeight parameter customize the height of the provided logo. It supportes values from column F in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value set, 76px is used as default.
+7. **Logo height** 
+The **logoHeight** parameter customize the height of the provided logo. It supportes values from column F in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value set, 76px is used as default.
 
 An initial SAS URL such as 
 ```
@@ -95,8 +95,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&logoHeight=90
 ```
 
-5. **LogoMarginTop**
-The logoMarginTop parameter customize the distance from the top of the iframe to the logo. It supports value from column G in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value is set, 0px is used by default.
+8. **Logo margin top**
+The **logoMarginTop** parameter customize the distance from the top of the iframe to the logo. It supports value from column G in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value is set, 0px is used by default.
 
 An initial SAS URL such as 
 ```
@@ -107,8 +107,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&logoMargintop=10
 ```
 
-6. **LogoMarginBottom**
-The logoMarginTop parameter customize the distance from the bottom ofthe logo to the text in iframe. It supports value from column H in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value is set, no value is used as default.
+9. **Logo margin bottom**
+The **logoMarginBottom** parameter customize the distance from the bottom ofthe logo to the text in iframe. It supports value from column H in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx). If no value is set, no value is used as default.
 
 An initial SAS URL such as 
 ```
@@ -119,8 +119,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&logoMarginBottom=-30
 ```
 
-7. **BackgroundColor**
-The backgroundColor parameter customize the background color of pages from SAS wizard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php).
+10. **Background color**
+The **backgroundColor** parameter customize the background color of pages from SAS wizard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php).
 
 An initial SAS URL such as 
 ```
@@ -131,8 +131,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&backgroundColor=blue
 ```
 
-8. **TextColor**
-The textColor parameter customize the color of the text (except exception text) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php).
+11. **Text color**
+The **textColor** parameter customize the color of the text (except exception text) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php).
 
 An initial SAS URL such as 
 ```
@@ -143,8 +143,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&textColor=blue
 ```
 
-9. **ButtonBackgroundColor** 
-The buttonBackgroundColor parameter customize the color of button (primary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+12. **Button background color** 
+The **buttonBackgroundColor** parameter customize the color of button (primary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
 
 An initial SAS URL such as 
 ```
@@ -155,8 +155,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&buttonBackgroundColor=blue
 ```
 
-10. **ButtonTextColor**
-The buttonTextColor parameter customize the color of the text from button (primary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+13. **Button text color**
+The **buttonTextColor** parameter customize the color of the text from button (primary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
 
 An initial SAS URL such as 
 ```
@@ -167,8 +167,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&buttontextColor=white
 ```
 
-11. **SecondaryButtonBackgroundColor**
-The secondaryButtonBackgroundColor parameter customize the color of the button (secondary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+14. **Secondary button background color**
+The **secondaryButtonBackgroundColor** parameter customize the color of the button (secondary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
 
 An initial SAS URL such as 
 ```
@@ -179,8 +179,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&secondaryButtonBackgroundColor=blue
 ```
 
-12. **SecondaryButtonTextColor**
-The secondaryButtonTextColor parameter customize the color of the text from button (secondary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Font Family](https://www.cssfontstack.com/)
+15. **Secondary button text color**
+The **secondaryButtonTextColor** parameter customize the color of the text from button (secondary buttons) on all pages of the SAS wizzard. It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Font Family](https://www.cssfontstack.com/)
 
 An initial SAS URL such as 
 ```
@@ -191,8 +191,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&secondaryButtonTextColor=black
 ```
 
-13. **CustomFontFamily**
-The customFontFamily parameter customize the color of the text from button (secondary buttons) on all pages of the SAS wizzard. It supports value from column C in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+16. **Custom font family**
+The **customFontFamily** parameter customize the color of the text from button (secondary buttons) on all pages of the SAS wizzard. It supports value from column C in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
 
 An initial SAS URL such as 
 ```
@@ -203,8 +203,8 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&customFontFamily=arial
 ```
 
-14. **WithClose**
-The withClose parameter customizes the handling of the final step in the SAS authentication and signature flow, either for error cases or the successful authentication and signature case. Since the SAS web application can be emdedded in an iFrame, for example, the client might need to customize the way SAS is behaving with regards to closing the window and notifying the embedding client about the finish of the SAS flow.
+17. **With close**
+The **withClose** parameter customizes the handling of the final step in the SAS authentication and signature flow, either for error cases or the successful authentication and signature case. Since the SAS web application can be emdedded in an iFrame, for example, the client might need to customize the way SAS is behaving with regards to closing the window and notifying the embedding client about the finish of the SAS flow.
 The withClose parameter is a boolean parameter, with values “true”/”false” and, if omitted, “true”. The following behaviour is implemented by SAS, based on the value of this parameter:
 * “true” or missing: SAS displays the “Close” and “Continue” buttons, in case of error and, respectively, authentication and signature success. When the user clicks on either of these buttons, if SAS is running as standalone web page (in its own window or tab), SAS attempts at closing the current window or tab. If SAS detects that it is running in an iFrame, then it sends a Post Message to the embedding client and does not attempt to close the current window (as it is normally impossible to do it). See the Post Message API section below for more details on the communication with an embedding client.
 * “false”: SAS does not display the “Close” nor the “Continue” buttons, in case of error and, respectively, authentication and signature success. When the user reaches the final error or success pages, upon rendering the page, SAS checks whether it is running as standalone web application or embedded in an iFrame/custom window. If running as standalone web application, SAS does nothing. If running as embedded web application, SAS sends a Post Message to the embedding client. See the Post Message API section below for more details on the communication with an embedding client.
