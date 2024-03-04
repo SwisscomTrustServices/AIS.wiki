@@ -203,7 +203,7 @@ can be customized with this parameter as it follows:
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&customFontFamily=arial
 ```
 17. **Custom hyperlink color**
-The **customHyperlinkColor** parameter customize the color of hyperlink text (re-send SMS). It supports value from column C in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
+The **customHyperlinkColor** parameter customize the color of hyperlink text (re-send SMS). It supports value from column D in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here 
 
 An initial SAS URL such as 
 ```
