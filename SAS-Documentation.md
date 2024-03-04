@@ -202,8 +202,19 @@ can be customized with this parameter as it follows:
 ```
 http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&customFontFamily=arial
 ```
+17. **Custom hyperlink color**
+The **customHyperlinkColor** parameter customize the color of hyperlink text (re-send SMS). It supports value from column C in the table: [SAS GUI parameters](https://github.com/SwisscomTrustServices/AIS/blob/master/sas.documentation/SAS%20new%20parameters.xlsx), descrbed also here [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
 
-17. **With close**
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&customHyperlinkColor=black
+```
+
+18. **With close**
 The **withClose** parameter customizes the handling of the final step in the SAS authentication and signature flow, either for error cases or the successful authentication and signature case. Since the SAS web application can be emdedded in an iFrame, for example, the client might need to customize the way SAS is behaving with regards to closing the window and notifying the embedding client about the finish of the SAS flow.
 The withClose parameter is a boolean parameter, with values “true”/”false” and, if omitted, “true”. The following behaviour is implemented by SAS, based on the value of this parameter:
 * “true” or missing: SAS displays the “Close” and “Continue” buttons, in case of error and, respectively, authentication and signature success. When the user clicks on either of these buttons, if SAS is running as standalone web page (in its own window or tab), SAS attempts at closing the current window or tab. If SAS detects that it is running in an iFrame, then it sends a Post Message to the embedding client and does not attempt to close the current window (as it is normally impossible to do it). See the Post Message API section below for more details on the communication with an embedding client.
