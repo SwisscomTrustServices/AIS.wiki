@@ -248,6 +248,7 @@ http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pas
 ```
 
 20. **autofillDomain**
+
 ! Only for iFrame case.
 In order for autofill to work, the domain is needed to be part of SMS. In order to set the domain of the application that is using iframe, please set autofillDomain property in link.
 
