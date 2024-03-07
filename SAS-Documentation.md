@@ -235,6 +235,32 @@ The following screenshot shows the SAS success page with withClose=false:
 [[/images/iFrameGuide_4.png]]
 
 
+19. **withAutofill**
+
+The autofill parameter enables the automatically completion of code and submit of "code" page. This flag needs to be set on true/false if you want to enable this feature. If you are using this page as an iframe, you should also take into consideration the point 20. If you open it as a separate page, just set it on true and it will work.
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&withAutofill=true
+```
+
+20. **autofillDomain**
+! Only for iFrame case.
+In order for autofill to work, the domain is needed to be part of SMS. In order to set the domain of the application that is using iframe, please set autofillDomain property in link.
+
+An initial SAS URL such as 
+```
+http://sas.swisscom.com/sas-server/web/tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en
+```
+can be customized with this parameter as it follows:
+```
+http://sas.swisscom.com/sas-server/web/ tk9bb15fb8144b4618a2fa3feab428e989tx/pass?lang=en&withAutofill=true&autofillDomain=yourDomain.com
+```
+
+
 #### **iFrame based Event Handling**
 The SAS web application can be either called in a standalone window/tab or can be invoked in an embedded iFrame. The latter option is more suitable for clients that want to show SAS in a particular area of their website, maintaining this way the overall look and feel and not disrupting the client’s web application flow too much.
 SAS is perfectly capable of running in an iFrame, in almost any size combination. Moreover, SAS is compatible and supports any 3rd party content blocking policy, therefore running fine in any browser configuration (i.e. with or without session cookies).
