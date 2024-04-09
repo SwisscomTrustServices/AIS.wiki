@@ -303,7 +303,7 @@ The iFrame element that embeds SAS can be configured to run SAS in a sandboxed e
         <iframe name="sas-iframe"  
                 src="${sasUrl}"  
                 class="sas-iframe" 
-                sandbox="allow-forms allow-scripts allow-same-origin"
+                sandbox="allow-forms allow-scripts"
         ></iframe> 
     </div> 
 </body>
@@ -313,7 +313,12 @@ _**Note: the script from above needs to be implemented by the user in his applic
 The policy is required in this form because: 
 * "allow-form": SAS uses forms to transfer data from one step to another 
 * "allow-scripts": SAS uses JavaScript to perform client-side validation (there is also server-side validation) and to move the user to the next step 
-* "allow-same-origin": SAS loads JavaScript files and other resources from its own domain, which will, in most cases, be different than the domain of the application that is embedding SAS.
+
+SAS loads JavaScript files and other resources from its own domain, which will, in most cases, be different than the domain of the application that is embedding SAS.
+For this, client needs to add one of the following CSP Headers (PROD or PREPROD) depending on what iframe is using:
+frame-src 'self' https://ais-sas.swisscom.com https://ais-sas.pre.swissdigicert.ch
+
+### ! PLEASE DO NOT USE: allow-scripts and allow-same-origin in the same time, since this will allow atacker to run JavaScript in iframe sandbox
 
 #### **Post Message API**
 For cases when the SAS web application is embedded in an iFrame or managed window, the SAS web application makes use of the Post Message JavaScript API to communicate with the embedding client and notify it when the SAS flow has finished with success or error. In case of an error, there is also some info on the reason why the flow finished with error. 
