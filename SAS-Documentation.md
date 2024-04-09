@@ -314,7 +314,8 @@ The policy is required in this form because:
 * "allow-form": SAS uses forms to transfer data from one step to another 
 * "allow-scripts": SAS uses JavaScript to perform client-side validation (there is also server-side validation) and to move the user to the next step 
 
-SAS loads JavaScript files and other resources from its own domain, which will, in most cases, be different than the domain of the application that is embedding SAS.
+# SAS loads JavaScript files and other resources from its own domain, which will, in most cases, be different than the domain of the application that is embedding SAS.
+
 For this, client needs to add one of the following CSP Headers (PROD or PREPROD) depending on what iframe is using:
 frame-src 'self' https://ais-sas.swisscom.com https://ais-sas.pre.swissdigicert.ch
 
