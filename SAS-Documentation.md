@@ -319,7 +319,7 @@ SAS loads JavaScript files and other resources from its own domain, which will, 
 For this, client needs to add one of the following CSP Headers (PROD or PREPROD) depending on what iframe is using:
 frame-src 'self' https://ais-sas.swisscom.com https://ais-sas.pre.swissdigicert.ch
 
-### ! PLEASE DO NOT USE: allow-scripts and allow-same-origin in the same time, since this will allow atacker to run JavaScript in iframe sandbox
+### ! PLEASE DO NOT USE:_ allow-scripts_ and _allow-same-origin_ in the same time, since this will allow atacker to run JavaScript in iframe sandbox
 
 #### **Post Message API**
 For cases when the SAS web application is embedded in an iFrame or managed window, the SAS web application makes use of the Post Message JavaScript API to communicate with the embedding client and notify it when the SAS flow has finished with success or error. In case of an error, there is also some info on the reason why the flow finished with error. 
