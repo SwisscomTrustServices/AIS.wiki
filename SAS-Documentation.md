@@ -317,7 +317,9 @@ The policy is required in this form because:
 SAS loads JavaScript files and other resources from its own domain, which will, in most cases, be different than the domain of the application that is embedding SAS.
 
 For this, client needs to add one of the following CSP Headers (PROD or PREPROD) depending on what iframe is using:
+```
 frame-src 'self' https://ais-sas.swisscom.com https://ais-sas.pre.swissdigicert.ch
+```
 
 ### ! PLEASE DO NOT USE:_ allow-scripts_ and _allow-same-origin_ in the same time, since this will allow atacker to run JavaScript in iframe sandbox
 
